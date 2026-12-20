@@ -14,7 +14,7 @@
 
 
 <p align="center">
-  <a href="https://github.com/Lawhoer?tab=repositories">
+  <a href="https://lawhoer.github.io/Portfolio_Frontend/">
     <img width="1000" height="160" src="https://github.com/user-attachments/assets/aad75270-c87d-4e02-aa3f-fb7afd41d7d7" 
     alt="Featured work by Eren Akıncı: .NET MAUI, ASP.NET Core and machine learning projects. See the pinned repositories below."
     title="Featured work · pinned repositories below" />
